@@ -387,24 +387,21 @@
         font-size:13.5px;line-height:1.55;color:#c9b489;
       }
 
-      /* ---------- Boston IDX search ---------- */
-      .idx-search{max-width:920px;margin:0 auto;text-align:center}
+      /* ---------- Boston search click-through ---------- */
+      .idx-search{max-width:760px;margin:0 auto;text-align:center}
       .idx-search h3{
         margin:0 0 8px;font-family:"Cinzel",serif;font-weight:600;text-transform:uppercase;
         font-size:17px;letter-spacing:.26em;color:var(--gold);
       }
-      .idx-actions{margin:18px 0 4px}
-      .idx-actions .btn{font-size:15px;padding:14px 34px}
-      .idx-frame{
-        margin:22px auto 0;border:1px solid #c9963c;background:#f5f0eb;
-        box-shadow:0 14px 40px rgba(0,0,0,.6),0 0 20px rgba(217,164,65,.13),inset 0 1px 0 rgba(255,240,190,.4);
+      .search-link-row{margin:16px auto 4px}
+      .search-link{
+        display:inline-block;padding:10px 6px;
+        font-family:"Cinzel",serif;font-size:19px;font-weight:600;letter-spacing:.14em;
+        color:var(--gold-bright);text-decoration:underline;
+        text-decoration-color:var(--gold-line);text-underline-offset:7px;
       }
-      .idx-frame iframe{display:block;width:100%;height:980px;border:0;background:#f5f0eb}
-      .idx-note{font-size:16.5px;margin:12px auto 0}
-      .idx-note a{color:var(--pale)}
+      .search-link:hover,.search-link:focus-visible{color:#fff;text-decoration-color:var(--gold-bright)}
       .mls-grid.two{grid-template-columns:1fr 1fr;max-width:760px;margin-top:34px}
-      .buyer-panel{margin-top:34px;text-align:center}
-      .buyer-panel form.quote{text-align:left}
 
       /* ---------- Compliance ---------- */
       .compliance{margin-top:38px;padding-top:24px;border-top:1px solid rgba(232,185,79,.25);text-align:center}
@@ -737,8 +734,6 @@
         .report{padding:20px 16px 16px}
         .facts{grid-template-columns:1fr 1fr}
         .mls-grid,.mls-grid.two{grid-template-columns:1fr}
-        .idx-frame iframe{height:860px}
-        .idx-actions .btn{width:100%;justify-content:center;padding:14px 16px}
         table.comps thead{display:none}
         table.comps, table.comps tbody, table.comps tr{display:block}
         table.comps tr{padding:10px 0;border-bottom:1px solid var(--gold-line)}
@@ -862,48 +857,13 @@
       <section class="section" id="listings">
         <h2>Listings</h2>
         <div class="divider"><i></i></div>
-        <p class="lede">Search Boston homes for sale or rent — live MLS listings, right here.</p>
-        <p>The Boston search below is live now through MLS Property Information Network (MLS PIN), the MLS for Massachusetts, using the IDX search included with Michael&rsquo;s own MLS PIN subscription. IDX (Internet Data Exchange) is the MLS program that lets a participating broker display other brokers&rsquo; listings on his own website, so what you search here is the MLS itself — not a portal&rsquo;s copy of it. Los Angeles and Delaware searches follow below as each of those MLSs activates its feed.</p>
+        <p class="lede">Search Boston homes for sale or rent &mdash; live MLS listings.</p>
+        <p>The Boston search runs on MLS PIN&rsquo;s free IDX &mdash; the Internet Data Exchange program of MLS Property Information Network, the MLS for Massachusetts, included with Michael&rsquo;s own MLS PIN subscription &mdash; so what you search is the MLS itself, not a portal&rsquo;s copy of it. It lives on its own page:</p>
 
         <div class="idx-search">
-          <h3>Massachusetts — Boston &amp; Greater Boston</h3>
-          <p>Search homes <strong>for sale or for rent</strong> across Boston and Greater Boston: Residential For Sale and Residential For Rent, plus Land For Sale, Commercial For Sale, Commercial For Lease, and Business Opportunity listings. Under Agreement, Sold, and Rented searches are switched on as well, and open-house information is shown where the listing provides it.</p>
-          <p>The search covers 104 towns and areas in Michael&rsquo;s primary coverage area — every Boston neighborhood, from Back Bay, Beacon Hill, the South End, and Fenway to Charlestown, Dorchester, Jamaica Plain, and West Roxbury — plus Brookline, Cambridge, Newton, Quincy, Somerville, and the Greater Boston towns beyond.</p>
-          <div class="idx-actions">
-            <a class="btn" href="https://idx.mlspin.com/MLS.IDX/Search/?encReq=wAbBrw381crIhEJhILCsHaSYEjoY4ZnuNizP1ceqt3Ww+UJPLZHvHbmNGlbwBWziySDX0dvvn0hFOEm+CwFaA3xvVPNiaRP7Ek7OFAFKEWU=" target="_blank" rel="noopener">Search Boston Homes &#8599;</a>
-          </div>
-          <div class="idx-frame">
-            <iframe src="https://idx.mlspin.com/MLS.IDX/Search/?encReq=wAbBrw381crIhEJhILCsHaSYEjoY4ZnuNizP1ceqt3Ww+UJPLZHvHbmNGlbwBWziySDX0dvvn0hFOEm+CwFaA3xvVPNiaRP7Ek7OFAFKEWU=" title="Search Boston homes for sale or rent — MLS PIN IDX search" loading="lazy"></iframe>
-          </div>
-          <p class="idx-note">Search provided by MLS PIN. If the search does not load in the frame above, <a href="https://idx.mlspin.com/MLS.IDX/Search/?encReq=wAbBrw381crIhEJhILCsHaSYEjoY4ZnuNizP1ceqt3Ww+UJPLZHvHbmNGlbwBWziySDX0dvvn0hFOEm+CwFaA3xvVPNiaRP7Ek7OFAFKEWU=" target="_blank" rel="noopener">open the Boston home search in a new tab</a>.</p>
-        </div>
-
-        <div class="inset-panel buyer-panel">
-          <h3>Found a Home You Love?</h3>
-          <p><strong>Engage Michael as your exclusive Buyer&rsquo;s Agent.</strong> Send the property below, and Michael will represent you — and only you — on it: pricing it honestly, arranging the showing, and negotiating and navigating the closing on your side of the table.</p>
-          <p>The first step is representation, stated plainly: Michael will send you the Massachusetts Mandatory Licensee-Consumer Relationship Disclosure to sign, then a buyer representation agreement engaging him as your exclusive Buyer&rsquo;s Agent. His full CMA on the property follows once you are represented — representation first, never the other way around. Sending this enquiry starts that conversation; it does not by itself create an agency relationship.</p>
-          <form class="quote" id="buyerForm" novalidate>
-            <label for="b-name">Full Name</label>
-            <input id="b-name" name="fullname" type="text" autocomplete="name" />
-            <label for="b-email">Email</label>
-            <input id="b-email" name="email" type="email" autocomplete="email" />
-            <label for="b-phone">Phone</label>
-            <input id="b-phone" name="phone" type="tel" autocomplete="tel" />
-            <label for="b-property">Property Address, MLS Number, or Listing Link</label>
-            <input id="b-property" name="property" type="text" placeholder="e.g. 123 Commonwealth Ave, Boston — or paste the listing link" />
-            <label for="b-interest">I Am Interested In</label>
-            <select id="b-interest" name="interest">
-              <option>Buying this home</option>
-              <option>Renting this home</option>
-              <option>Buying or renting — still deciding</option>
-            </select>
-            <label for="b-notes">Anything Michael Should Know? (Optional)</label>
-            <textarea id="b-notes" name="notes"></textarea>
-            <p class="form-error" id="errBuyer" hidden>Please complete your name, a valid email, a phone number, and the property you are asking about — your enquiry goes to Michael personally.</p>
-            <button class="btn" type="submit">Engage Michael as My Exclusive Buyer&rsquo;s Agent</button>
-            <p class="form-done" id="buyerDone" hidden>Thank you — your email app should now open with your enquiry addressed to Michael. Send it, and he will be in touch: the first step is the Massachusetts Mandatory Licensee-Consumer Relationship Disclosure, then your buyer representation agreement.</p>
-          </form>
-          <p style="margin-top:16px">Prefer to talk first? Call <a href="tel:+13108965003">(310) 896-5003</a>.</p>
+          <h3>Massachusetts &mdash; Boston &amp; Greater Boston</h3>
+          <p>Homes for sale and for rent across Boston and Greater Boston, through MLS PIN&rsquo;s IDX search.</p>
+          <p class="search-link-row"><a class="search-link" href="search.html">Search Boston Homes &rarr;</a></p>
         </div>
 
         <div class="mls-grid two">
@@ -1296,39 +1256,6 @@
           done.hidden = false;
         });
 
-        var buyerForm = document.getElementById('buyerForm');
-        buyerForm.addEventListener('submit', function (e) {
-          e.preventDefault();
-          var bName = val('b-name');
-          var bEmail = val('b-email');
-          var bPhone = val('b-phone');
-          var bProperty = val('b-property');
-          var bDigits = bPhone.replace(/\D/g, '');
-          var errBuyer = document.getElementById('errBuyer');
-          if (!bName || bEmail.indexOf('@') < 1 || bEmail.indexOf('.') < 0 || bDigits.length < 7 || !bProperty) {
-            errBuyer.hidden = false;
-            return;
-          }
-          errBuyer.hidden = true;
-          var bSubject = 'Exclusive Buyer\u2019s Agent enquiry \u2014 ' + bProperty;
-          var bBody = 'EXCLUSIVE BUYER\u2019S AGENT ENQUIRY \u2014 Boston Home Search\n\n'
-            + 'PROPERTY\n'
-            + 'Address / MLS number / listing link: ' + bProperty + '\n'
-            + 'Interest: ' + document.getElementById('b-interest').value + '\n\n'
-            + 'CONTACT CARD\n'
-            + 'Name: ' + bName + '\n'
-            + 'Email: ' + bEmail + '\n'
-            + 'Phone: ' + bPhone + '\n\n'
-            + 'REPRESENTATION\n'
-            + 'I would like to engage Michael A.J. Ferretti as my exclusive Buyer\u2019s Agent for this property. '
-            + 'I understand the next step is signing the Massachusetts Mandatory Licensee-Consumer Relationship Disclosure, '
-            + 'then a buyer representation agreement, and that Michael\u2019s full CMA follows once I am represented.\n\n'
-            + 'Notes: ' + (val('b-notes') || '\u2014');
-          window.location.href = 'mailto:michaelferretti@dupontst.com'
-            + '?subject=' + encodeURIComponent(bSubject)
-            + '&body=' + encodeURIComponent(bBody);
-          document.getElementById('buyerDone').hidden = false;
-        });
       })();
     </script>
   </body>
