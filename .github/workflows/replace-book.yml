@@ -1,0 +1,22 @@
+name: Replace book.html
+on:
+  push:
+    paths:
+      - '.github/workflows/replace-book.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  replace-book:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Move uploaded file into place as book.html
+        run: |
+          test -f book-direct-stay-at-74-sydney.html
+          mv book-direct-stay-at-74-sydney.html book.html
+          git config user.name "DuPontSt"
+          git config user.email "DuPontSt@users.noreply.github.com"
+          git add -A
+          git commit -m 'Book Direct page — CALM Room headline price $75/night (20% promo on, guests pay $60)'
+          git push
