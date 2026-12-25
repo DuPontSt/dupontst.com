@@ -1,0 +1,24 @@
+name: Replace book.html with CALM Room gallery version
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  replace-book:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Replace book.html with uploaded version
+        run: |
+          set -e
+          git config user.name "DuPontSt"
+          git config user.email "DuPontSt@users.noreply.github.com"
+          git rm -q book-direct-test.html test-rename-check-2.txt test-rename-check.html
+          git checkout 117f9c7 -- book-direct-stay-at-74-sydney.html
+          git rm -q book.html
+          git mv book-direct-stay-at-74-sydney.html book.html
+          git rm -q .github/workflows/replace-book-html.yml
+          git commit -m "Book Direct page — CALM Room gallery filled with 6 real photos from Airbnb listing"
+          git push
